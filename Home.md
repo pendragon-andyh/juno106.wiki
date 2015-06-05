@@ -1,14 +1,17 @@
 Welcome to the juno106 wiki!
 
 Sound sources:
-* [DCO](Digital controlled oscillator - DCO)
-* [DCO](Sub oscillator - SUB)
+* [Digital controlled oscillator - DCO](DCO)
+* [Sub oscillator - SUB](SUB)
 * [Noise](Noise)
 
 Processing:
-* [HPF](High pass filter - HPF)
-* [VCF](Voltage controlled low pass filter - VCF)
+* [High pass filter - HPF](HPF)
+* [Voltage controlled low pass filter - VCF](VCF)
 
 Modulation:
-* [LFO](Low frequency oscillator - LFO)
-* [ENV](Envelope)
+* [Low frequency oscillator - LFO](LFO)
+* [Envelope - ENV](ENV)
+
+MIDI
+* TBC
