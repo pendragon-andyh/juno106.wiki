@@ -4,10 +4,12 @@ The Juno 106 DCO can produce band-limited pulse and sawtooth waveforms. TBC
 #Controls
 ##Waveforms
 ###Pulse
-A value of 0 gives a normal square wave (50:50 duty cycle).
-A value of 5 gives 25:75 duty cycle.
-A value of 10 gives 15:85 duty cycle.
+* A value of 0 gives a normal square wave (50:50 duty cycle).
+* A value of 5 gives 25:75 duty cycle.
+* A value of 10 gives 15:85 duty cycle.
+
 If the "PWM Mode Switch" is in the "LFO" position then the LFO modulates the pulse-width. I would guess that it modulates the width relative to the current setting of the "Pulse Modulation Knob".
+
 TBC
 
 ###Sawtooth
